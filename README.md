@@ -1,0 +1,1 @@
+# pc-de-linha-gamer
